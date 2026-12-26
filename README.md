@@ -6,7 +6,9 @@
 
 ## This is me ✨
 
-I am a Senior Fullstack Software Engineer passionate about entrepreneurship and startups.
+I am a Senior Software Engineer with 4+ years of experience building products with TypeScript, React, Node.js, Go, and Python, including LLM features in production.
+
+I am a biomedical engineer by training, and I am especially interested in climate tech and biotech startups.
 
 ## Technologies 🛠️
 
@@ -17,7 +19,6 @@ I am a Senior Fullstack Software Engineer passionate about entrepreneurship and 
     <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
     <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" alt="Python">
     <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
-    <img src="https://img.shields.io/badge/Solidity-e6e6e6?style=for-the-badge&logo=solidity&logoColor=black" alt="Solidity">
 </p>
 
 ### Frameworks
